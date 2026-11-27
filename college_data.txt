@@ -1,0 +1,25 @@
+COLLEGE NAME: vijayam institute of technology
+
+COURSES:
+cse
+ai & ds
+ai & ml
+ece
+eee
+
+ADMISSION:
+Students must submit their application form,
+academic certificates and required documents.
+
+FEES:
+Contact the college office for the latest fee details.
+
+SCHOLARSHIPS:
+Scholarships may be available for eligible students.
+
+HOSTEL:
+Contact the college office for hostel availability.
+
+CONTACT:
+Email: vijayamit2023@gmail.com
+Phone: 9347732636
